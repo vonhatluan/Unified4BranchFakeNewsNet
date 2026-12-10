@@ -1,0 +1,8 @@
+Bộ dữ liệu,Số mẫu Test,Accuracy (%),Macro-F1,ROC-AUC
+1_Content_WELFake,646,98.14,0.9814,0.9996
+3_Multimodal_Fakeddit,6208,87.77,0.8724,0.9498
+4_Multimodal_MediaEval2025,2,100.0,1.0,
+5_RAG_XFact,986,75.86,0.7394,0.8267
+6_RAG_ViFactCheck_VN,42,76.19,0.7529,0.8346
+7_Graph_UPFD,52,76.92,0.7562,0.8471
+8_Graph_PHEME,64,71.88,0.7,0.8167

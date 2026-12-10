@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Large model weights & checkpoints (>100 MB)
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Large processed datasets (>100 MB)
+processed_data/
+*.jsonl
+
+# Kaggle / runtime artifacts
+*.db
+.gradio/
+.virtual_documents/
+.ipynb_checkpoints/

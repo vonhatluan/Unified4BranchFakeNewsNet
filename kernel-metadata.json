@@ -1,0 +1,30 @@
+{
+  "id": "vnhtlun/fakenewsdetection-4branch-8datasets",
+  "id_no": 138870762,
+  "title": "FakeNewsDetection-4Branch-8Datasets",
+  "code_file": "fakenewsdetection-4branch-8datasets.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "ahmed8585/fakeddit-datasets-new",
+    "vkhoai/mediaeval2025",
+    "manuelcecerepalazzo/pheme-dataset",
+    "vnhtlun/reintel",
+    "abdullaalljaberispan/upfd-data",
+    "quangjames/vifactcheck",
+    "nitaisatapathy/welfake-dataset",
+    "iakhtar0/x-fact-dataset-preprocessed"
+  ],
+  "kernel_sources": [
+    "vnhtlun/fakenewsdetection-4branch-8datasets"
+  ],
+  "competition_sources": [],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}
